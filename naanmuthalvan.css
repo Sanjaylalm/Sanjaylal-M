@@ -1,0 +1,108 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #eef0f2;
+    color: #23232b;
+    margin: 0;
+    line-height: 1.7;
+}
+
+nav {
+    background: #512da8;
+    padding: 0.7em 0;
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+    top: 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    list-style: none;
+    margin: 0;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: #ffb300;
+}
+
+#hero {
+    margin-top: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #d1c4e9;
+    height: 350px;
+}
+
+.hero-content {
+    text-align: center;
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 60px;
+    border: 4px solid #512da8;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+
+section {
+    padding: 45px 12% 25px 12%;
+}
+
+h1, h2 {
+    margin: 0;
+    color: #512da8;
+}
+
+button#toggleProjects {
+    background: #512da8;
+    color: #fff;
+    border: none;
+    padding: 0.4em 1em;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+button#toggleProjects:hover {
+    background: #ffb300;
+    color: #512da8;
+}
+
+#projectsList {
+    margin-top: 15px;
+    background: #f3e5f5;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+footer {
+    background: #23232b;
+    color: #fff;
+    text-align: center;
+    padding: 22px 0;
+    margin-top: 40px;
+}
+
+@media (max-width: 800px) {
+    section {
+        padding: 30px 5% 20px 5%;
+    }
+    #hero {
+        height: auto;
+        flex-direction: column;
+        margin-top: 60px;
+    }
+}
